@@ -1,0 +1,38 @@
+body {
+    font-family: 'Inter'; /* Семейство шрифтов */
+    font-size: 15px; /* Размер основного шрифта в <p></p>  */
+    color: #222222; /* Цвет основного текста */ 
+    background-color: #d6ff6b;
+    
+}
+h2 {
+    background-color: #ffffff; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+      
+}
+
+h4 {
+    animation: color-change 3s infinite;
+}
+
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif, 'Inter';
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
+.image {
+  width: 300px;
+  height: 250px;
+}
+
+
+
+@keyframes color-change {
+  0%   { color: rgb(231, 105, 105); }
+  50%  { color: rgb(164, 55, 55); }
+  100% { color: rgb(231, 105, 105); }
+}
